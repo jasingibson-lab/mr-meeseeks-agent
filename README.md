@@ -6,6 +6,7 @@ This project was built to explore the architecture of modern AI agents: combinin
 
 ## 🚀 Features
 * **Cloud-Hosted LLM:** Runs the HuggingFaceTB/SmolLM-1.7B-Instruct model on Google Colab's temporary cloud servers.
+* **GPU Acceleration:** Detects and utilizes NVIDIA T4 GPUs on Google Colab to dramatically speed up text generation compared to CPU-only environments.
 * **Live Web Search:** Automatically queries DuckDuckGo for real-time information if the user's prompt is longer than 3 words.
 * **Dynamic Token Limits:** Calculates the maximum allowed response length based on the length of the user's prompt (up to a hard cap), preventing the model from rambling and saving compute.
 * **Custom Persona:** Uses a configurable System Prompt to force the AI to adopt the persona of "Mr. Meeseeks" from *Rick and Morty*.
