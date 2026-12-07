@@ -1,3 +1,4 @@
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jasingibson-lab/mr-meeseeks-agent/blob/main/mr_meeseeks_agent.ipynb)
 # Mr. Meeseeks AI Agent
 
 A custom, cloud-hosted AI agent built using Hugging Face Transformers, Gradio, and DuckDuckGo Search. 
